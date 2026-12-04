@@ -110,3 +110,4 @@ sudo sed -i 's/<inet-address value="${jboss.bind.address:127.0.0.1}"/<inet-addre
 ```
 sudo systemctl restart wildfly
 ```
+
